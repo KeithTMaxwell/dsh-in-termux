@@ -1,0 +1,25 @@
+build/
+.tools/
+*.keystore
+*.jks
+local.properties
+
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local signing material and Android packages
+/signing/
+*.p12
+*.apk
+*.idsig
+
+# Private DSH configuration, authentication and runtime state
+.env
+.env.local
+.dsh/
+deepseek.json
+.credentials.yaml
+entry-url
+server.log
+*.before-dsh-app-*
